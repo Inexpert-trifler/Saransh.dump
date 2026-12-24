@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uttkarsh Chambiyal — Frontend Developer &amp; B.Tech CSE Student</title>
+  <meta name="description"
+    content="Uttkarsh Chambiyal is a B.Tech CSE student in Bengaluru building fast, animated web experiences, solving DSA problems every day and open to internships." />
+  <meta name="author" content="Uttkarsh Chambiyal" />
+  <link rel="canonical" href="https://www.uttkarshchambiyal.com/" />
+  <meta name="theme-color" content="#0c0e12" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.uttkarshchambiyal.com/" />
+  <meta property="og:title" content="Uttkarsh Chambiyal — Frontend Developer &amp; B.Tech CSE Student" />
+  <meta property="og:description" content="Fast, animated web experiences, daily DSA and open-source builds. Open to internships." />
+  <meta property="og:image" content="https://www.uttkarshchambiyal.com/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@uttkarshx26" />
+  <meta name="twitter:image" content="https://www.uttkarshchambiyal.com/og-image.jpg" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Uttkarsh Chambiyal",
+    "jobTitle": "Frontend Developer",
+    "url": "https://www.uttkarshchambiyal.com/",
+    "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN" },
+    "sameAs": [
+      "https://github.com/Uttkarshchambiyal",
+      "https://www.linkedin.com/in/uttkarsh-chambiyal/",
+      "https://x.com/uttkarshx26"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..112,400..900&family=Cormorant:ital,wght@0,400;0,500;1,500&family=Kaushan+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <noscript><style>.loader { display: none; } body.is-loading { overflow: auto; }</style></noscript>
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+
+  <script type="module" src="/script.js"></script>
+</head>
+
+<body class="is-loading">
+  <a class="skip-link" href="#work">Skip to content</a>
+
+  <!-- Fixed canvas: paints each section's background colour + slow contour lines -->
+  <canvas class="bg-gl" aria-hidden="true"></canvas>
+
+  <!-- Font-independent UC mark, then a staggered curtain reveal -->
+  <div class="loader" aria-hidden="true">
+    <svg class="loader-mark" viewBox="0 0 124 122" shape-rendering="geometricPrecision"><defs><mask id="loader-u-pen" maskUnits="userSpaceOnUse" x="-12" y="-12" width="148" height="134"><path class="loader-pen" pathLength="1" d="M8 45 C25 27 60 12 78 12 C70 25 33 70 14 96 C20 102 50 70 72 53 C88 40 104 25 115 16 C100 37 63 83 57 96 C63 100 83 87 95 77" /></mask></defs><path class="loader-u" mask="url(#loader-u-pen)" d="M70.33 6.17C73.67 5.89 75.46 5.89 77.17 6.53C78.87 7.17 79.95 8.92 80.55 10C81.15 11.08 81.33 10.83 80.8 13C80.26 15.17 78.63 20.28 77.33 23C76.03 25.72 74.94 26.92 73 29.33C71.06 31.75 72.69 30.1 65.67 37.48C58.64 44.85 37.17 66.95 30.83 73.58C24.5 80.22 28.28 76.35 27.67 77.31C27.05 78.26 26.98 78.87 27.14 79.33C27.31 79.79 27.97 80.09 28.67 80.07C29.37 80.05 27.28 81.98 31.33 79.22C35.38 76.46 45.73 69.08 52.98 63.5C60.23 57.92 65.66 53.58 74.83 45.74C84 37.9 101.92 21.75 108 16.46C114.08 11.17 110.31 14.53 111.33 14C112.36 13.47 113.25 13.22 114.17 13.28C115.08 13.35 116.24 13.84 116.83 14.38C117.43 14.91 117.64 15.17 117.74 16.5C117.83 17.83 117.82 20.58 117.42 22.33C117.02 24.08 121.46 19.67 115.33 27C109.21 34.33 87.8 57.94 80.69 66.33C73.57 74.72 74.68 74.17 72.62 77.33C70.55 80.5 69 83.69 68.29 85.33C67.57 86.97 68.1 86.63 68.33 87.17C68.56 87.7 68.67 88.39 69.67 88.54C70.67 88.69 70.28 89.95 74.33 88.08C78.39 86.21 90.45 78.91 94 77.31C97.55 75.72 95.47 77.72 95.63 78.5C95.8 79.28 97.37 79.58 94.98 82C92.6 84.42 86.02 89.77 81.33 93C76.64 96.23 70.39 99.79 66.83 101.38C63.28 102.96 62.19 102.62 60 102.52C57.81 102.41 54.97 101.35 53.67 100.74C52.37 100.13 52.57 99.76 52.2 98.83C51.83 97.9 51.38 97.03 51.43 95.17C51.49 93.31 51.29 90.75 52.52 87.67C53.75 84.58 55.88 80.94 58.82 76.67C61.76 72.39 68.25 64.72 70.17 62C72.09 59.28 78.25 54.48 70.33 60.33C62.42 66.19 31.67 90.56 22.67 97.11C13.67 103.66 18 99.22 16.33 99.65C14.67 100.08 13.67 99.83 12.67 99.69C11.67 99.56 11.14 99.42 10.33 98.83C9.53 98.25 8.49 97.5 7.83 96.17C7.18 94.83 6.35 92.94 6.41 90.83C6.46 88.72 7.42 85.56 8.17 83.5C8.91 81.44 8.55 81.61 10.88 78.5C13.21 75.39 14.75 72.36 22.15 64.83C29.54 57.31 49.17 39.28 55.25 33.33C61.33 27.39 58.29 30.02 58.61 29.17C58.93 28.32 58.3 28.05 57.17 28.24C56.04 28.43 56.42 28.07 51.83 30.28C47.25 32.49 35.78 38.62 29.67 41.5C23.56 44.38 18.5 46.49 15.17 47.58C11.83 48.66 11 48.14 9.67 48.01C8.33 47.89 7.66 47.42 7.17 46.83C6.67 46.25 6.45 45.61 6.7 44.5C6.96 43.39 6.63 43.14 8.68 40.17C10.74 37.19 15.52 30.25 19.04 26.67C22.57 23.09 26.67 20.7 29.83 18.68C32.99 16.67 34.81 15.94 38 14.57C41.19 13.2 45.81 11.53 49 10.47C52.19 9.41 53.61 8.93 57.17 8.21C60.72 7.49 67 6.45 70.33 6.17Z" /><path class="loader-swash" pathLength="1" d="M6 114 C 34 107, 84 103, 122 108" /></svg>
+  </div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <a href="#top" class="logo" data-scroll-to aria-label="Uttkarsh Chambiyal, back to top">
+      <span class="logo-top">Uttkarsh</span>
+      <span class="logo-bottom">Chambiyal</span>
+    </a>
+    <div class="header-actions">
+      <a href="#hire" class="btn-lime" data-scroll-to>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 4h12v8H2z M2 4l6 5 6-5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        <span>Hire me</span>
+      </a>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <nav class="menu" id="menu" aria-label="Main" aria-hidden="true">
+    <div class="menu-inner">
+      <ul class="menu-links">
+        <li><a href="#top" data-scroll-to>Home</a></li>
+        <li><a href="#journey" data-scroll-to><em>Journey</em></a></li>
+        <li><a href="#work" data-scroll-to>Work</a></li>
+        <li><a href="#practice" data-scroll-to><em>Practice</em></a></li>
+        <li><a href="#stack" data-scroll-to>Stack</a></li>
+        <li><a href="#hire" data-scroll-to><em>Hire me</em></a></li>
+      </ul>
+      <div class="menu-foot">
+        <a href="https://github.com/Uttkarshchambiyal" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/uttkarsh-chambiyal/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/uttkarshx26" target="_blank" rel="noopener">X</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+
+    <!-- ================= HERO (light, portrait first; pins and the photo shrinks into the note frame) ================= -->
+    <section class="hero" data-theme="paper">
+      <canvas class="hero-gl" aria-hidden="true"></canvas>
+      <h1 class="sr-only">Uttkarsh Chambiyal, frontend developer and B.Tech CSE student in Bengaluru</h1>
+
+      <div class="note-marquee" aria-hidden="true">
+        <div class="marquee-row serif-row" data-marquee="1">
+          <span>Learning in public&nbsp;·&nbsp;</span><span>Learning in public&nbsp;·&nbsp;</span><span>Learning in public&nbsp;·&nbsp;</span><span>Learning in public&nbsp;·&nbsp;</span>
+        </div>
+        <div class="marquee-row sans-row" data-marquee="-1">
+          <span>Shipping every week&nbsp;·&nbsp;</span><span>Shipping every week&nbsp;·&nbsp;</span><span>Shipping every week&nbsp;·&nbsp;</span><span>Shipping every week&nbsp;·&nbsp;</span>
+        </div>
+      </div>
+
+      <div class="hero-name" aria-hidden="true"><span>Uttkarsh</span></div>
+
+      <div class="scene-frame">
+        <div class="scene-inner">
+          <div class="hero-photo">
+            <div class="hp-media"><img class="hp-base" src="/person.png" alt="Portrait of Uttkarsh Chambiyal" width="1024" height="571" fetchpriority="high" /></div>
+          </div>
+        </div>
+      </div>
+
+      <p class="caption scene-caption">A note from Uttkarsh</p>
+      <div class="scene-sig" data-signature></div>
+
+      <!-- small notched card, bottom left -->
+      <aside class="hero-card" aria-label="Right now">
+        <svg class="hero-card-outline" viewBox="0 0 112 212" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M8 22.5H72Q78.5 22.5 81 16.5L84 7Q86.5 .5 93 .5H104Q111.5 .5 111.5 8V204Q111.5 211.5 104 211.5H8Q.5 211.5 .5 204V30Q.5 22.5 8 22.5Z" />
+        </svg>
+        <p class="caption hero-card-top">Now building</p>
+        <a class="hero-card-row" href="#work" data-scroll-to>
+          <span class="hero-card-icon hc-term" aria-hidden="true">
+            <svg viewBox="0 0 40 28" fill="none"><rect x=".75" y=".75" width="38.5" height="26.5" rx="5" stroke="currentColor" stroke-width="1.2" /><path d="M9 10l5 4-5 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            <i></i>
+          </span>
+          <span class="caption">Flux</span>
+          <span class="caption">interpreter</span>
+        </a>
+        <span class="hero-card-line" aria-hidden="true"></span>
+        <div class="hero-card-row">
+          <span class="hero-card-icon hc-brace" aria-hidden="true">{ }</span>
+          <span class="caption">B.Tech CSE<br />since 2025</span>
+        </div>
+      </aside>
+
+      <div class="hero-side">
+        <p class="caption hero-avail"><span class="dot dot-dark"></span>Open to internships · 2026</p>
+        <p class="hero-side-text">Frontend developer &amp; CSE student building <em>fast, animated</em> web experiences.</p>
+        <a href="#work" class="btn-lime" data-scroll-to><span>View my work</span><span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <!-- ================= STATEMENT ================= -->
+    <section class="note" data-theme="olive">
+      <div class="statement-wrap">
+        <p class="caption statement-cap">B.Tech CSE &nbsp;·&nbsp; Bengaluru</p>
+        <p class="statement" data-words>
+          Turning <em>ideas</em> into interfaces, solving <em>problems</em> every day and shipping
+          it all to the <em>web</em>. Learning in public, one commit at a time.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= JOURNEY — horizontal gallery, olive fades to paper ================= -->
+    <section class="journey" id="journey" data-theme="olive" aria-label="The journey">
+      <svg class="svg-sprite" aria-hidden="true" focusable="false"><symbol id="ic-claude" viewBox="0 0 24 24"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></symbol><symbol id="ic-openai" viewBox="0 0 24 24"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></symbol></svg>
+      <div class="hz-pin">
+        <div class="hz-track">
+          <div class="hz-col hz-col-intro">
+            <p class="caption hz-cap">2025 → now</p>
+            <h2 class="title"><span class="title-sans">The</span><span class="title-serif">journey</span></h2>
+            <p class="hz-intro-text" data-hl>From my first <b>hello, world</b> to shipping with <b>Claude</b> and <b>Codex</b> as my pair programmers. Keep scrolling.</p>
+          </div>
+
+          <div class="hz-col hz-col-1">
+            <span class="hz-year" aria-hidden="true">2025</span>
+            <figure class="hz-item hz-s1">
+              <figcaption class="caption hz-cap">Bengaluru, 2025</figcaption>
+              <div class="tile tile-day"><span class="tile-day-no">Day 01</span><span class="tile-day-txt">B.Tech, Computer Science &amp; Engineering</span></div>
+            </figure>
+            <figure class="hz-item hz-s2">
+              <figcaption class="caption hz-cap">First program, 2025</figcaption>
+              <div class="tile tile-code" aria-label="A first C program that prints hello, world">
+                <span class="tile-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+<pre><code><span class="k">#include</span> <span class="s">&lt;stdio.h&gt;</span>
+
+<span class="k">int</span> main(<span class="k">void</span>) {
+  printf(<span class="s">"hello, world\n"</span>);
+  <span class="k">return</span> 0;
+}</code></pre>
+              </div>
+            </figure>
+          </div>
+
+          <div class="hz-col hz-col-2">
+            <blockquote class="hz-quote">
+              <p>I don't wait to feel <b>ready</b>. I build it, break it, and <b>learn</b> from what's left.</p>
+              <span class="hz-sig" data-signature></span>
+            </blockquote>
+            <figure class="hz-item hz-s3">
+              <figcaption class="caption hz-cap">Learning in public, 2025</figcaption>
+              <div class="tile tile-graph"><div class="graph" aria-hidden="true"></div><p class="tile-graph-txt"><b>Every day on GitHub</b><span>DSA in C, Java, website clones and my first portfolio</span></p></div>
+            </figure>
+          </div>
+
+          <div class="hz-col hz-col-ai">
+            <figure class="hz-item hz-s7">
+              <figcaption class="caption hz-cap">How I build, 2026</figcaption>
+              <div class="tile tile-duo" role="img" aria-label="Claude Code and Codex, my AI pair programmers">
+                <span class="duo-marks" aria-hidden="true"><svg><use href="#ic-claude"/></svg><svg><use href="#ic-openai"/></svg></span>
+                <span class="duo-name" aria-hidden="true"><span class="duo-line"><span>Claude</span></span><span class="duo-line"><span><i class="duo-x">&times;</i>Codex</span></span></span>
+                <span class="tile-day-txt duo-txt" aria-hidden="true">My AI pair programmers</span>
+              </div>
+            </figure>
+            <figure class="hz-item hz-s8">
+              <figcaption class="caption hz-cap">Pair programming, 2026</figcaption>
+              <div class="tile tile-git">
+                <svg class="git" viewBox="0 0 300 116" role="img" aria-label="A git graph: a Claude Code branch and a Codex branch split off main and merge back in">
+                  <text class="git-lbl" x="6" y="50">main</text>
+                  <text class="git-lbl git-lbl-c" x="92" y="10" data-x="78">claude-code</text>
+                  <text class="git-lbl git-lbl-x" x="172" y="113" data-x="158">codex</text>
+                  <path class="git-path git-main" pathLength="1" d="M6 58 H292"/>
+                  <path class="git-path git-claude" pathLength="1" d="M30 58 C48 58 48 20 66 20 H150 C168 20 168 58 186 58" data-from="30" data-to="186"/>
+                  <path class="git-path git-codex" pathLength="1" d="M110 58 C128 58 128 96 146 96 H222 C240 96 240 58 258 58" data-from="110" data-to="258"/>
+                  <circle class="git-dot git-dot-m" cx="16" cy="58" r="3.4" data-x="16"/>
+                  <circle class="git-dot git-dot-c" cx="110" cy="20" r="3.4" data-x="110"/>
+                  <circle class="git-dot git-dot-c" cx="132" cy="20" r="3.4" data-x="132"/>
+                  <circle class="git-dot git-dot-x" cx="186" cy="96" r="3.4" data-x="186"/>
+                  <circle class="git-dot git-dot-x" cx="206" cy="96" r="3.4" data-x="206"/>
+                  <circle class="git-dot git-dot-m" cx="186" cy="58" r="4.2" data-x="186"/>
+                  <circle class="git-dot git-dot-m" cx="258" cy="58" r="4.2" data-x="258"/>
+                  <g class="git-badge git-badge-c" data-x="78"><circle cx="78" cy="20" r="10"/><use href="#ic-claude" x="72" y="14" width="12" height="12"/></g>
+                  <g class="git-badge git-badge-x" data-x="158"><circle cx="158" cy="96" r="10"/><use href="#ic-openai" x="152" y="90" width="12" height="12"/></g>
+                  <g class="git-head" data-x="290"><circle cx="290" cy="58" r="9"/><circle cx="290" cy="58" r="4.6"/></g>
+                </svg>
+                <div class="tile-graph-txt">
+                  <b>One main branch</b>
+                  <span>Claude Code and Codex branch off with me, and everything merges back into main.</span>
+                </div>
+              </div>
+            </figure>
+          </div>
+
+          <div class="hz-col hz-col-3">
+            <span class="hz-year" aria-hidden="true">2026</span>
+            <figure class="hz-item hz-s4">
+              <figcaption class="caption hz-cap">Flux, 2026</figcaption>
+              <div class="tile tile-term" aria-label="The Flux REPL doubling a list with a pipeline">
+                <span class="tile-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+<pre><code><span class="p">flux&gt;</span> [1, 2, 3] |&gt; map(x =&gt; x * 2)
+<span class="o">[2, 4, 6]</span>
+<span class="p">flux&gt;</span> let greet = (n) =&gt; "hi " + n
+<span class="p">flux&gt;</span> greet("world")
+<span class="o">"hi world"</span>
+<span class="p">flux&gt;</span> <span class="cursor-blink"></span></code></pre>
+              </div>
+            </figure>
+            <figure class="hz-item hz-s5">
+              <figcaption class="caption hz-cap">Horizon County, 2026</figcaption>
+              <div class="tile tile-stat"><span class="tile-stat-num">36.7<small>km</small></span><span class="tile-stat-txt">of roads in a Three.js world</span></div>
+            </figure>
+          </div>
+
+          <div class="hz-col hz-col-4">
+            <blockquote class="hz-quote">
+              <p>Every problem I solve goes on <b>GitHub</b>: the wins and the <b>wrong answers</b>.</p>
+              <span class="hz-sig" data-signature></span>
+            </blockquote>
+            <figure class="hz-item hz-s6">
+              <figcaption class="caption hz-cap">Now, 2026</figcaption>
+              <a class="tile tile-now" href="#hire" data-scroll-to>
+                <span class="tile-now-top"><span class="dot dot-dark"></span>Open to internships</span>
+                <span class="tile-now-big">Next<br>chapter?</span>
+                <span class="tile-now-go">Let's talk <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M4 11h14M12 5l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              </a>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BUILD / SOLVE ================= -->
+    <section class="split" data-theme="paper">
+      <span class="split-glyph split-glyph-l" aria-hidden="true">&#123;</span>
+      <span class="split-glyph split-glyph-r" aria-hidden="true">&#125;</span>
+      <div class="split-inner">
+        <a class="split-col split-col-l" href="#work" data-scroll-to>
+          <h2 class="split-title"><span class="title-serif">Build<svg class="swoosh" viewBox="0 0 300 40" fill="none" aria-hidden="true"><path pathLength="1" d="M6 30 C 70 12, 160 6, 294 16" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg></span><span class="title-sans">things</span></h2>
+          <p class="split-text" data-hl>Six pinned <b>projects</b>, from a language interpreter to a 3D driving world.</p>
+          <span class="split-go" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M4 11h14M12 5l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+        <a class="split-col split-col-r" href="#practice" data-scroll-to>
+          <h2 class="split-title"><span class="title-serif">Solve<svg class="swoosh" viewBox="0 0 300 40" fill="none" aria-hidden="true"><path pathLength="1" d="M6 30 C 70 12, 160 6, 294 16" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg></span><span class="title-sans">problems</span></h2>
+          <p class="split-text" data-hl><b><span data-codolio="total">261</span> problems</b> and counting, across every platform I practise on.</p>
+          <span class="split-go" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M4 11h14M12 5l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= WORK — staggered card grid ================= -->
+    <section class="work" id="work" data-theme="night">
+      <div class="container">
+        <header class="section-head">
+          <h2 class="title"><span class="title-sans">Selected</span><span class="title-serif">work</span></h2>
+          <p class="section-intro" data-hl>The six projects pinned on my GitHub, from a programming language to a 3D driving world.</p>
+        </header>
+        <div class="pgrid">
+            <div class="pcol">
+              <article class="pcard" style="--accent:#2b5cff">
+                <a class="pcard-media" href="https://python-mastery-tracker.vercel.app" target="_blank" rel="noopener" aria-label="Open Python Mastery Tracker">
+                  <span class="pcard-glow" aria-hidden="true"></span>
+                  <img src="/project-previews/python-mastery-tracker.webp" alt="Python Mastery Tracker preview" width="1600" height="1000" loading="lazy" decoding="async" />
+                  <span class="pcard-view" aria-hidden="true">View<svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4.5M11 3v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </a>
+                <div class="pcard-body">
+                  <p class="caption pcard-kind"><span>01</span>Learning tool</p>
+                  <p class="pcard-desc">A gamified, local-first Python tracker with a 10-phase curriculum, streaks, a Pomodoro timer and a LinkedIn post generator.</p>
+                  <ul class="pcard-tags"><li>React</li><li>TypeScript</li><li>Tailwind</li></ul>
+                </div>
+                <div class="pcard-foot">
+                  <div class="pcard-links"><a href="https://python-mastery-tracker.vercel.app" target="_blank" rel="noopener">Live site<span aria-hidden="true">↗</span></a><a href="https://github.com/Uttkarshchambiyal/Python-Mastery-Tracker" target="_blank" rel="noopener">Code<span aria-hidden="true">↗</span></a></div>
+                  <h3 class="pcard-label"><b>Python Mastery Tracker</b><span>2026</span></h3>
+                </div>
+              </article>
+              <article class="pcard" style="--accent:#ff4d2e">
+                <a class="pcard-media" href="https://horizon-drive-coast.uttkarshchambiyal.chatgpt.site" target="_blank" rel="noopener" aria-label="Open Horizon County">
+                  <span class="pcard-glow" aria-hidden="true"></span>
+                  <img src="/project-previews/horizon-county.webp" alt="Horizon County preview" width="1600" height="1000" loading="lazy" decoding="async" />
+                  <span class="pcard-view" aria-hidden="true">View<svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4.5M11 3v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </a>
+                <div class="pcard-body">
+                  <p class="caption pcard-kind"><span>02</span>Three.js world</p>
+                  <p class="pcard-desc">An original browser driving world: nine cars, 36.7 km of roads, career events and three stunt tracks.</p>
+                  <ul class="pcard-tags"><li>Three.js</li><li>JavaScript</li><li>WebGL</li></ul>
+                </div>
+                <div class="pcard-foot">
+                  <div class="pcard-links"><a href="https://horizon-drive-coast.uttkarshchambiyal.chatgpt.site" target="_blank" rel="noopener">Live site<span aria-hidden="true">↗</span></a><a href="https://github.com/Uttkarshchambiyal/horizon-county" target="_blank" rel="noopener">Code<span aria-hidden="true">↗</span></a></div>
+                  <h3 class="pcard-label"><b>Horizon County</b><span>2026</span></h3>
+                </div>
+              </article>
+            </div>
+            <div class="pcol">
+              <article class="pcard" style="--accent:#eeece5">
+                <a class="pcard-media" href="https://github.com/Uttkarshchambiyal/a-programming-language-interpreter" target="_blank" rel="noopener" aria-label="Open Flux Interpreter">
+                  <span class="pcard-glow" aria-hidden="true"></span>
+                  <img src="/project-previews/flux-interpreter.webp" alt="Flux Interpreter preview" width="1600" height="1000" loading="lazy" decoding="async" />
+                  <span class="pcard-view" aria-hidden="true">View<svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4.5M11 3v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </a>
+                <div class="pcard-body">
+                  <p class="caption pcard-kind"><span>03</span>Programming language</p>
+                  <p class="pcard-desc">A small programming language with pipeline syntax, closures and an interactive REPL, built one token at a time.</p>
+                  <ul class="pcard-tags"><li>Interpreter</li><li>Parser</li><li>REPL</li></ul>
+                </div>
+                <div class="pcard-foot">
+                  <div class="pcard-links"><a href="https://github.com/Uttkarshchambiyal/a-programming-language-interpreter" target="_blank" rel="noopener">Code<span aria-hidden="true">↗</span></a></div>
+                  <h3 class="pcard-label"><b>Flux Interpreter</b><span>2026</span></h3>
+                </div>
+              </article>
+              <article class="pcard" style="--accent:#ff5a1f">
+                <a class="pcard-media" href="https://uttkarshchambiyal.github.io/subway-surfers-rea/" target="_blank" rel="noopener" aria-label="Open Subway Surfers REA">
+                  <span class="pcard-glow" aria-hidden="true"></span>
+                  <img src="/project-previews/subway-surfers-rea.webp" alt="Subway Surfers REA preview" width="1600" height="1000" loading="lazy" decoding="async" />
+                  <span class="pcard-view" aria-hidden="true">View<svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4.5M11 3v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </a>
+                <div class="pcard-body">
+                  <p class="caption pcard-kind"><span>04</span>Game reconstruction</p>
+                  <p class="pcard-desc">An unofficial reconstruction for WebGL, Android and iOS, with recovered assets and shared gameplay across platforms.</p>
+                  <ul class="pcard-tags"><li>TypeScript</li><li>WebGL</li><li>Reverse engineering</li></ul>
+                </div>
+                <div class="pcard-foot">
+                  <div class="pcard-links"><a href="https://uttkarshchambiyal.github.io/subway-surfers-rea/" target="_blank" rel="noopener">Live site<span aria-hidden="true">↗</span></a><a href="https://github.com/Uttkarshchambiyal/subway-surfers-rea" target="_blank" rel="noopener">Code<span aria-hidden="true">↗</span></a></div>
+                  <h3 class="pcard-label"><b>Subway Surfers REA</b><span>2026</span></h3>
+                </div>
+              </article>
+            </div>
+            <div class="pcol">
+              <article class="pcard" style="--accent:#9fd36b">
+                <a class="pcard-media" href="https://main.d32my0bksmpqr2.amplifyapp.com/" target="_blank" rel="noopener" aria-label="Open ClaimLens">
+                  <span class="pcard-glow" aria-hidden="true"></span>
+                  <img src="/project-previews/claimlens.webp" alt="ClaimLens preview" width="1600" height="1000" loading="lazy" decoding="async" />
+                  <span class="pcard-view" aria-hidden="true">View<svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4.5M11 3v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </a>
+                <div class="pcard-body">
+                  <p class="caption pcard-kind"><span>05</span>AWS application</p>
+                  <p class="pcard-desc">Turns complex medical claim documents into a calm, traceable review where every finding links back to its source.</p>
+                  <ul class="pcard-tags"><li>Python</li><li>AWS Amplify</li></ul>
+                </div>
+                <div class="pcard-foot">
+                  <div class="pcard-links"><a href="https://main.d32my0bksmpqr2.amplifyapp.com/" target="_blank" rel="noopener">Live site<span aria-hidden="true">↗</span></a><a href="https://github.com/Uttkarshchambiyal/ClaimLens_AWS" target="_blank" rel="noopener">Code<span aria-hidden="true">↗</span></a></div>
+                  <h3 class="pcard-label"><b>ClaimLens</b><span>2026</span></h3>
+                </div>
+              </article>
+              <article class="pcard" style="--accent:#e0323c">
+                <a class="pcard-media" href="https://github.com/Uttkarshchambiyal/SwiftUI" target="_blank" rel="noopener" aria-label="Open SwiftUI Lab">
+                  <span class="pcard-glow" aria-hidden="true"></span>
+                  <img src="/project-previews/swiftui.webp" alt="SwiftUI Lab preview" width="1600" height="1000" loading="lazy" decoding="async" />
+                  <span class="pcard-view" aria-hidden="true">View<svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4.5M11 3v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </a>
+                <div class="pcard-body">
+                  <p class="caption pcard-kind"><span>06</span>Apple platforms</p>
+                  <p class="pcard-desc">A visual home for SwiftUI ideas: small projects and thoughtful interfaces, one idea at a time.</p>
+                  <ul class="pcard-tags"><li>SwiftUI</li><li>Xcode</li></ul>
+                </div>
+                <div class="pcard-foot">
+                  <div class="pcard-links"><a href="https://github.com/Uttkarshchambiyal/SwiftUI" target="_blank" rel="noopener">Code<span aria-hidden="true">↗</span></a></div>
+                  <h3 class="pcard-label"><b>SwiftUI Lab</b><span>2026</span></h3>
+                </div>
+              </article>
+            </div>
+        </div>
+        <div class="work-more">
+          <span class="work-more-icon" aria-hidden="true">&lt;/&gt;</span>
+          <p class="work-more-text">Thirty-eight repositories and counting,<br>all of them public on GitHub</p>
+          <a href="https://github.com/Uttkarshchambiyal?tab=repositories" target="_blank" rel="noopener" class="btn-lime"><span>All projects on GitHub</span><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4.5M11 3v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRACTICE — live from Codolio ================= -->
+    <section class="practice" id="practice" data-theme="night">
+      <div class="practice-pin">
+        <div class="container practice-board">
+          <div class="practice-top">
+            <p class="caption practice-cap"><span class="dot"></span>Synced from Codolio</p>
+            <div class="odo" data-codolio="odo" role="img" aria-label="261 problems solved"></div>
+            <h2 class="title practice-title"><span class="title-sans">Problems solved</span><span class="title-serif">&amp; counting</span></h2>
+            <div class="practice-aside">
+              <p class="section-intro">Every problem across <b data-codolio="platforms">four platforms</b>, tracked in one place. Each square below is a day of practice.</p>
+              <div class="practice-actions">
+                <a class="btn-lime" href="https://codolio.com/profile/Uttkarshchambiyal" target="_blank" rel="noopener"><span>My Codolio</span><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4.5M11 3v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                <a class="btn-outline" href="https://github.com/Uttkarshchambiyal/LEET-CODE" target="_blank" rel="noopener"><span>Solutions</span></a>
+              </div>
+            </div>
+          </div>
+
+          <figure class="ps-card heat-card">
+            <header class="ps-head">
+              <p class="caption ps-kind"><span>01</span>Practice calendar</p>
+              <p class="caption ps-meta" data-codolio="range">Last 12 months · every platform</p>
+            </header>
+            <div class="heat" aria-hidden="true">
+              <span class="heat-corner"></span>
+              <div class="heat-months"></div>
+              <div class="heat-days"><span>Mon</span><span></span><span>Wed</span><span></span><span>Fri</span><span></span><span></span></div>
+              <div class="heat-grid"></div>
+            </div>
+            <span class="heat-tip" aria-hidden="true"></span>
+            <figcaption class="heat-foot">
+              <div class="heat-stats">
+                <p class="heat-stat"><b data-heat="days">0</b><span class="caption">Active days</span></p>
+                <p class="heat-stat"><b data-heat="subs">0</b><span class="caption">Submissions</span></p>
+                <p class="heat-stat"><b data-heat="streak">0</b><span class="caption">Best streak, days</span></p>
+              </div>
+              <p class="caption heat-legend" aria-hidden="true">Less<i data-l="0"></i><i data-l="1"></i><i data-l="2"></i><i data-l="3"></i><i data-l="4"></i>More</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="ps-bento">
+          <article class="ps-card ps-platforms">
+            <header class="ps-head">
+              <p class="caption ps-kind"><span>02</span>Platforms</p>
+              <p class="caption ps-meta">Solved on each</p>
+            </header>
+            <div class="split-bar" aria-hidden="true"></div>
+            <ul class="plat-list"></ul>
+          </article>
+
+          <article class="ps-card ps-diff">
+            <header class="ps-head">
+              <p class="caption ps-kind"><span>03</span>Difficulty</p>
+              <p class="caption ps-meta">Data structures &amp; algorithms</p>
+            </header>
+            <div class="diff-body">
+              <div class="donut">
+                <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="donut-track" cx="60" cy="60" r="50" fill="none" stroke-width="11"/><g class="donut-segs"></g></svg>
+                <p class="donut-mid"><b data-num="0">0</b><span class="caption">DSA problems</span></p>
+              </div>
+              <ul class="diff-legend"></ul>
+            </div>
+            <div class="diff-extra"></div>
+          </article>
+
+          <article class="ps-card ps-miles">
+            <header class="ps-head">
+              <p class="caption ps-kind"><span>04</span>Milestones</p>
+              <p class="caption ps-meta">Badges &amp; contests</p>
+            </header>
+            <ul class="ms-list"></ul>
+          </article>
+
+          <article class="ps-card ps-topics">
+            <header class="ps-head">
+              <p class="caption ps-kind"><span>05</span>Topics</p>
+              <p class="caption ps-meta" data-codolio="topics">Most practised</p>
+            </header>
+            <ol class="topics"></ol>
+          </article>
+        </div>
+
+        <p class="caption numbers-cap">On GitHub</p>
+        <ul class="numbers">
+          <li><span class="numbers-num" data-count="38" data-gh="repos">38</span><span class="caption">Public repositories</span></li>
+          <li><span class="numbers-num" data-count="14" data-gh="deploys">14</span><span class="caption">Live deployments</span></li>
+          <li><span class="numbers-num" data-count="35" data-gh="followers">35</span><span class="caption">GitHub followers</span></li>
+          <li><span class="numbers-num" data-count="26" data-gh="stars">26</span><span class="caption">Stars earned</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= STACK ================= -->
+    <section class="stack" id="stack" data-theme="paper">
+      <div class="container stack-head">
+        <h2 class="title"><span class="title-sans">Tools</span><span class="title-serif">&amp; tech</span></h2>
+        <span class="stack-script" aria-hidden="true">Stack</span>
+        <p class="section-intro" data-hl>The languages, frameworks and tools I reach for, from the first commit to the last deploy.</p>
+      </div>
+      <div class="logo-rows" aria-label="Tech stack">
+        <div class="logo-row" data-marquee="1"><span class="tech"><img src="/logos/react.svg" alt="" width="30" height="30" loading="lazy" /><b>React</b></span><span class="tech"><img src="/logos/nextdotjs.svg" alt="" width="30" height="30" loading="lazy" /><b>Next.js</b></span><span class="tech"><img src="/logos/typescript.svg" alt="" width="30" height="30" loading="lazy" /><b>TypeScript</b></span><span class="tech"><img src="/logos/javascript.svg" alt="" width="30" height="30" loading="lazy" /><b>JavaScript</b></span><span class="tech"><img src="/logos/nodedotjs.svg" alt="" width="30" height="30" loading="lazy" /><b>Node.js</b></span><span class="tech"><img src="/logos/tailwindcss.svg" alt="" width="30" height="30" loading="lazy" /><b>Tailwind</b></span><span class="tech"><img src="/logos/threedotjs.svg" alt="" width="30" height="30" loading="lazy" /><b>Three.js</b></span><span class="tech"><img src="/logos/greensock.svg" alt="" width="30" height="30" loading="lazy" /><b>GSAP</b></span><span class="tech"><img src="/logos/express.svg" alt="" width="30" height="30" loading="lazy" /><b>Express</b></span><span class="tech"><img src="/logos/mongodb.svg" alt="" width="30" height="30" loading="lazy" /><b>MongoDB</b></span><span class="tech"><img src="/logos/react.svg" alt="" width="30" height="30" loading="lazy" /><b>React</b></span><span class="tech"><img src="/logos/nextdotjs.svg" alt="" width="30" height="30" loading="lazy" /><b>Next.js</b></span><span class="tech"><img src="/logos/typescript.svg" alt="" width="30" height="30" loading="lazy" /><b>TypeScript</b></span><span class="tech"><img src="/logos/javascript.svg" alt="" width="30" height="30" loading="lazy" /><b>JavaScript</b></span><span class="tech"><img src="/logos/nodedotjs.svg" alt="" width="30" height="30" loading="lazy" /><b>Node.js</b></span><span class="tech"><img src="/logos/tailwindcss.svg" alt="" width="30" height="30" loading="lazy" /><b>Tailwind</b></span><span class="tech"><img src="/logos/threedotjs.svg" alt="" width="30" height="30" loading="lazy" /><b>Three.js</b></span><span class="tech"><img src="/logos/greensock.svg" alt="" width="30" height="30" loading="lazy" /><b>GSAP</b></span><span class="tech"><img src="/logos/express.svg" alt="" width="30" height="30" loading="lazy" /><b>Express</b></span><span class="tech"><img src="/logos/mongodb.svg" alt="" width="30" height="30" loading="lazy" /><b>MongoDB</b></span></div>
+        <div class="logo-row" data-marquee="-1"><span class="tech"><img src="/logos/cplusplus.svg" alt="" width="30" height="30" loading="lazy" /><b>C++</b></span><span class="tech"><img src="/logos/c.svg" alt="" width="30" height="30" loading="lazy" /><b>C</b></span><span class="tech"><img src="/logos/python.svg" alt="" width="30" height="30" loading="lazy" /><b>Python</b></span><span class="tech"><img src="/logos/openjdk.svg" alt="" width="30" height="30" loading="lazy" /><b>Java</b></span><span class="tech"><img src="/logos/swift.svg" alt="" width="30" height="30" loading="lazy" /><b>Swift</b></span><span class="tech"><img src="/logos/git.svg" alt="" width="30" height="30" loading="lazy" /><b>Git</b></span><span class="tech"><img src="/logos/figma.svg" alt="" width="30" height="30" loading="lazy" /><b>Figma</b></span><span class="tech"><img src="/logos/vite.svg" alt="" width="30" height="30" loading="lazy" /><b>Vite</b></span><span class="tech"><img src="/logos/vercel.svg" alt="" width="30" height="30" loading="lazy" /><b>Vercel</b></span><span class="tech"><img src="/logos/netlify.svg" alt="" width="30" height="30" loading="lazy" /><b>Netlify</b></span><span class="tech"><img src="/logos/amazonwebservices.svg" alt="" width="30" height="30" loading="lazy" /><b>AWS</b></span><span class="tech"><img src="/logos/cplusplus.svg" alt="" width="30" height="30" loading="lazy" /><b>C++</b></span><span class="tech"><img src="/logos/c.svg" alt="" width="30" height="30" loading="lazy" /><b>C</b></span><span class="tech"><img src="/logos/python.svg" alt="" width="30" height="30" loading="lazy" /><b>Python</b></span><span class="tech"><img src="/logos/openjdk.svg" alt="" width="30" height="30" loading="lazy" /><b>Java</b></span><span class="tech"><img src="/logos/swift.svg" alt="" width="30" height="30" loading="lazy" /><b>Swift</b></span><span class="tech"><img src="/logos/git.svg" alt="" width="30" height="30" loading="lazy" /><b>Git</b></span><span class="tech"><img src="/logos/figma.svg" alt="" width="30" height="30" loading="lazy" /><b>Figma</b></span><span class="tech"><img src="/logos/vite.svg" alt="" width="30" height="30" loading="lazy" /><b>Vite</b></span><span class="tech"><img src="/logos/vercel.svg" alt="" width="30" height="30" loading="lazy" /><b>Vercel</b></span><span class="tech"><img src="/logos/netlify.svg" alt="" width="30" height="30" loading="lazy" /><b>Netlify</b></span><span class="tech"><img src="/logos/amazonwebservices.svg" alt="" width="30" height="30" loading="lazy" /><b>AWS</b></span></div>
+      </div>
+    </section>
+
+    <!-- ================= HIRE — copy left, collage right ================= -->
+    <section class="hire" id="hire" data-theme="paper">
+      <div class="container hire-grid">
+        <div class="hire-copy">
+          <p class="caption hire-cap"><span class="dot dot-dark"></span>Currently looking for</p>
+          <h2 class="title hire-title"><span class="title-sans">Internships</span><span class="title-sans">that ship</span><span class="title-serif">real products</span></h2>
+          <p class="hire-text" data-hl>Frontend or software engineering roles where I can learn from a real team and ship work people actually use.</p>
+          <div class="hire-actions">
+            <a href="mailto:uttkarshchambiyal26@gmail.com?subject=Internship%20opportunity" class="btn-lime"><span>Email me</span><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4.5M11 3v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a href="https://www.linkedin.com/in/uttkarsh-chambiyal/" target="_blank" rel="noopener" class="btn-outline"><span>LinkedIn</span></a>
+            <a href="/resume.pdf" target="_blank" rel="noopener" class="btn-outline" data-resume hidden><span>Résumé (PDF)</span></a>
+          </div>
+        </div>
+        <div class="hire-collage">
+          <div class="hcard hcard-1"><span class="hcard-no">01</span><p class="caption">Roles</p><p class="hcard-body">Frontend intern<br>Software engineering intern<br>Open-source contributor</p></div>
+          <div class="hcard hcard-2"><span class="hcard-no">02</span><p class="caption">Availability</p><p class="hcard-body">Part-time during semesters<br>Full-time in breaks</p></div>
+          <div class="hcard hcard-3"><span class="hcard-no">03</span><p class="caption">Where</p><p class="hcard-body">Bengaluru, on-site<br>or remote anywhere</p></div>
+          <span class="hire-stamp" aria-hidden="true">2026</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONNECT — a fanned hand of cards ================= -->
+    <section class="connect" data-theme="paper">
+      <div class="container">
+        <span class="connect-icon" aria-hidden="true">@</span>
+        <h2 class="title connect-title"><span class="title-sans">Find me</span><span class="title-serif">online</span></h2>
+        <ul class="fan">
+          <li class="fan-item"><a class="fcard fcard-gh" href="https://github.com/Uttkarshchambiyal" target="_blank" rel="noopener">
+            <span class="fcard-top"><span class="caption">GitHub</span><span class="fcard-go" aria-hidden="true">↗</span></span>
+            <span class="fcard-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span>
+            <span class="fcard-bottom"><b>@Uttkarshchambiyal</b><span class="caption">Code, every day</span></span>
+          </a></li>
+          <li class="fan-item"><a class="fcard fcard-li" href="https://www.linkedin.com/in/uttkarsh-chambiyal/" target="_blank" rel="noopener">
+            <span class="fcard-top"><span class="caption">LinkedIn</span><span class="fcard-go" aria-hidden="true">↗</span></span>
+            <span class="fcard-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span>
+            <span class="fcard-bottom"><b>uttkarsh-chambiyal</b><span class="caption">Updates &amp; posts</span></span>
+          </a></li>
+          <li class="fan-item"><a class="fcard fcard-x" href="https://x.com/uttkarshx26" target="_blank" rel="noopener">
+            <span class="fcard-top"><span class="caption">X / Twitter</span><span class="fcard-go" aria-hidden="true">↗</span></span>
+            <span class="fcard-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></span>
+            <span class="fcard-bottom"><b>@uttkarshx26</b><span class="caption">Thoughts, in public</span></span>
+          </a></li>
+          <li class="fan-item"><a class="fcard fcard-mail" href="mailto:uttkarshchambiyal26@gmail.com">
+            <span class="fcard-top"><span class="caption">Email</span><span class="fcard-go" aria-hidden="true">↗</span></span>
+            <span class="fcard-logo"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5" stroke="currentColor" stroke-width="2"/><path d="M3 6.5l9 7 9-7" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+            <span class="fcard-bottom"><b>Say hello</b><span class="caption">I reply to everything</span></span>
+          </a></li>
+        </ul>
+        <p class="connect-sub">Follow along while I build</p>
+        <div class="connect-links">
+          <a href="https://github.com/Uttkarshchambiyal" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/uttkarsh-chambiyal/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://x.com/uttkarshx26" target="_blank" rel="noopener">X</a>
+          <a href="mailto:uttkarshchambiyal26@gmail.com">Email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" id="contact">
+    <svg class="footer-tab" viewBox="0 0 320 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 44 C 34 44, 40 0, 84 0 H 236 C 280 0, 286 44, 320 44 Z"/></svg>
+    <div class="footer-card">
+      <div class="footer-statement">
+        <h2 class="footer-title"><span class="ln"><span class="title-sans">Always</span> <span class="title-serif">building</span></span><span class="ln"><span class="title-sans">the next</span> <span class="title-serif">thing</span><span class="title-sans">.</span></span></h2>
+      </div>
+
+      <div class="footer-col footer-left">
+        <p class="caption">Pages</p>
+        <a href="#journey" data-scroll-to>Journey</a>
+        <a href="#work" data-scroll-to>Work</a>
+        <a href="#practice" data-scroll-to>Practice</a>
+        <a href="#stack" data-scroll-to>Stack</a>
+      </div>
+      <a href="mailto:uttkarshchambiyal26@gmail.com" class="btn-lime footer-cta"><span>Get in touch</span><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4.5M11 3v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div class="footer-col footer-right">
+        <p class="caption">Follow on</p>
+        <a href="https://github.com/Uttkarshchambiyal" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/uttkarsh-chambiyal/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/uttkarshx26" target="_blank" rel="noopener">X / Twitter</a>
+      </div>
+
+      <div class="footer-word" aria-hidden="true">UTTKARSH</div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 <b>Uttkarsh Chambiyal</b>. All rights reserved.</span>
+      <span>Bengaluru, India · <span data-clock>--:--</span> IST</span>
+    </div>
+  </footer>
+</body>
+
+</html>
