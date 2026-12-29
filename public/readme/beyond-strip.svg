@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="304" viewBox="0 0 1200 304" fill="none" role="img" aria-label="Beyond the code — Achievements, Athletics, and Hobbies">
+  <!-- Card 01: Obsidian Slate -->
+  <g transform="translate(0 0)">
+    <rect width="384" height="304" rx="18" fill="#171412"/>
+    <rect x="0.5" y="0.5" width="383" height="303" rx="17.5" stroke="#f6f4f0" stroke-opacity="0.14"/>
+    <text x="28" y="38" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="11" font-weight="700" fill="#ff4d2e">01</text>
+    <text x="356" y="38" text-anchor="end" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="10" letter-spacing="0.14em" fill="#9ea5b5">ACHIEVEMENTS</text>
+    <text x="28" y="78" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.03em" fill="#f6f4f0">Hackathons &amp; Wins</text>
+
+    <line x1="28" y1="100" x2="356" y2="100" stroke="#f6f4f0" stroke-opacity="0.14"/>
+    <rect x="28" y="118" width="44" height="20" rx="5" fill="#ff4d2e" fill-opacity="0.18"/>
+    <text x="50" y="132" text-anchor="middle" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="10" font-weight="700" fill="#ff4d2e">2026</text>
+    <text x="84" y="132" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f6f4f0">Inter-College SIH Winner</text>
+    <text x="84" y="149" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9ea5b5">Top honours at campus SIH round.</text>
+
+    <rect x="28" y="175" width="44" height="20" rx="5" fill="#ff4d2e" fill-opacity="0.18"/>
+    <text x="50" y="189" text-anchor="middle" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="10" font-weight="700" fill="#ff4d2e">2×</text>
+    <text x="84" y="189" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f6f4f0">SIH Round 1 Qualifier</text>
+    <text x="84" y="206" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9ea5b5">Qualified twice in opening round.</text>
+
+    <rect x="28" y="232" width="44" height="20" rx="5" fill="#ff4d2e" fill-opacity="0.18"/>
+    <text x="50" y="246" text-anchor="middle" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="10" font-weight="700" fill="#ff4d2e">0→1</text>
+    <text x="84" y="246" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f6f4f0">Builder Sprints</text>
+    <text x="84" y="263" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9ea5b5">PW Hack2Skill &amp; Scaler DevForge.</text>
+  </g>
+
+  <!-- Card 02: Signal Vermilion -->
+  <g transform="translate(408 0)">
+    <rect width="384" height="304" rx="18" fill="#ff4d2e"/>
+    <text x="28" y="38" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="11" font-weight="700" fill="#171412">02</text>
+    <text x="356" y="38" text-anchor="end" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="10" letter-spacing="0.14em" fill="#171412" fill-opacity="0.72">ATHLETICS &amp; GRIT</text>
+    <text x="28" y="78" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.03em" fill="#171412">Built on the court</text>
+
+    <line x1="28" y1="100" x2="356" y2="100" stroke="#171412" stroke-opacity="0.22"/>
+    <text x="28" y="124" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#171412" fill-opacity="0.86">Discipline, split-second reads under pressure,</text>
+    <text x="28" y="141" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#171412" fill-opacity="0.86">and showing up when the match is on the line.</text>
+
+    <rect x="28" y="168" width="66" height="20" rx="5" fill="#171412"/>
+    <text x="61" y="182" text-anchor="middle" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#f6f4f0">NATIONAL</text>
+    <text x="106" y="182" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#171412">Badminton Player</text>
+    <text x="106" y="199" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#171412" fill-opacity="0.78">Speed, footwork &amp; singles grit.</text>
+
+    <rect x="28" y="226" width="66" height="20" rx="5" fill="#171412"/>
+    <text x="61" y="240" text-anchor="middle" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#f6f4f0">DISTRICT</text>
+    <text x="106" y="240" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#171412">Volleyball Player</text>
+    <text x="106" y="257" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#171412" fill-opacity="0.78">High-tempo competitive team play.</text>
+  </g>
+
+  <!-- Card 03: Warm Alabaster -->
+  <g transform="translate(816 0)">
+    <rect width="384" height="304" rx="18" fill="#f6f4f0"/>
+    <rect x="0.5" y="0.5" width="383" height="303" rx="17.5" stroke="#171412" stroke-opacity="0.16"/>
+    <text x="28" y="38" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="11" font-weight="700" fill="#ff4d2e">03</text>
+    <text x="356" y="38" text-anchor="end" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="10" letter-spacing="0.14em" fill="#595d68">HOBBIES &amp; FUEL</text>
+    <text x="28" y="78" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.03em" fill="#171412">Sports &amp; Music</text>
+
+    <line x1="28" y1="100" x2="356" y2="100" stroke="#171412" stroke-opacity="0.14"/>
+    <rect x="28" y="118" width="58" height="20" rx="5" fill="#171412" fill-opacity="0.08"/>
+    <text x="57" y="132" text-anchor="middle" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#171412">COURT</text>
+    <text x="98" y="132" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#171412">Badminton &amp; Volleyball</text>
+    <text x="98" y="149" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#595d68">Fast reflexes &amp; rallies.</text>
+
+    <rect x="28" y="175" width="58" height="20" rx="5" fill="#171412" fill-opacity="0.08"/>
+    <text x="57" y="189" text-anchor="middle" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#171412">ROUTINE</text>
+    <text x="98" y="189" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#171412">Training &amp; Fitness</text>
+    <text x="98" y="206" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#595d68">Stamina for long build nights.</text>
+
+    <rect x="28" y="232" width="58" height="20" rx="5" fill="#171412" fill-opacity="0.08"/>
+    <text x="57" y="246" text-anchor="middle" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#171412">SOUND</text>
+    <text x="98" y="246" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#171412">Music &amp; Focus Playlists</text>
+    <text x="98" y="263" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#595d68">Late-night deep-focus soundtracks.</text>
+  </g>
+</svg>

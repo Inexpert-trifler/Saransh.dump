@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="148" viewBox="0 0 1200 148" fill="none" role="img" aria-label="Visual system: Warm Alabaster, Obsidian Slate, and Signal Vermilion">
+  <rect width="1200" height="148" rx="16" fill="#0c0e12"/>
+  <rect x="0.5" y="0.5" width="1199" height="147" rx="15.5" stroke="#f6f4f0" stroke-opacity="0.12"/>
+
+  <!-- Section micro-label -->
+  <text x="36" y="34" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="10" letter-spacing="0.14em" fill="#9399a8">DESIGN SYSTEM · SURFACES &amp; TYPOGRAPHY</text>
+
+  <!-- Swatch 1: Warm Alabaster -->
+  <g transform="translate(36 52)">
+    <rect width="232" height="68" rx="10" fill="#f6f4f0"/>
+    <text x="16" y="31" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#171412">Warm Alabaster</text>
+    <text x="16" y="51" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="11" fill="#595d68">#F6F4F0 · PAPER</text>
+  </g>
+
+  <!-- Swatch 2: Obsidian Slate -->
+  <g transform="translate(284 52)">
+    <rect width="232" height="68" rx="10" fill="#171412" stroke="#f6f4f0" stroke-opacity="0.2"/>
+    <text x="16" y="31" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f6f4f0">Obsidian Slate</text>
+    <text x="16" y="51" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="11" fill="#9ea5b5">#0C0E12 · NIGHT</text>
+  </g>
+
+  <!-- Swatch 3: Signal Vermilion -->
+  <g transform="translate(532 52)">
+    <rect width="232" height="68" rx="10" fill="#ff4d2e"/>
+    <text x="16" y="31" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#171412">Signal Vermilion</text>
+    <text x="16" y="51" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="11" fill="#171412" fill-opacity="0.78">#FF4D2E · ACCENT</text>
+  </g>
+
+  <!-- Vertical separator -->
+  <line x1="794" y1="30" x2="794" y2="118" stroke="#f6f4f0" stroke-opacity="0.14"/>
+
+  <!-- Typography pairing block -->
+  <g transform="translate(822 52)">
+    <text x="0" y="21" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.03em" fill="#f6f4f0">Archivo <tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="400" font-size="26" fill="#ff4d2e">&amp; Cormorant</tspan></text>
+    <text x="0" y="45" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="10.5" letter-spacing="0.08em" fill="#9399a8">GROTESK · EDITORIAL SERIF · SF MONO</text>
+    <text x="0" y="64" font-family="'SF Mono', Menlo, Consolas, ui-monospace, monospace" font-size="10" letter-spacing="0.06em" fill="#595d68">SCROLL-DRIVEN · GSAP + LENIS + MOTION</text>
+  </g>
+</svg>
